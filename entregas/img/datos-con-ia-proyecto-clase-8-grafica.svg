@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="titulo grafica-desc">
+<title id="titulo">El total estable esconde la caída de Norte</title>
+<desc id="grafica-desc">Gráfica de barras agrupadas con las ventas mensuales por región de julio a septiembre de 2026. Norte, resaltada en rojo, cae de $257,600 a $46,500; el total mensual depurado se mantiene entre $675,800 y $707,500.</desc>
+<rect width="1000" height="590" fill="#ffffff"/>
+<text x="60" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#111827">El total estable esconde la caída de Norte</text>
+<text x="60" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#4B5563">Ventas por región, julio–septiembre 2026 (datos depurados). Norte cae 81.9 %; Centro y Sur compensan.</text>
+<rect x="95" y="96" width="13" height="13" rx="2" fill="#6B7280"/>
+<text x="114" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#374151">Centro</text>
+<rect x="185.6" y="96" width="13" height="13" rx="2" fill="#DC2626"/>
+<text x="204.6" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#374151" font-weight="700">Norte</text>
+<rect x="268.6" y="96" width="13" height="13" rx="2" fill="#CBD5E1"/>
+<text x="287.6" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#374151">Occidente</text>
+<rect x="382" y="96" width="13" height="13" rx="2" fill="#94A3B8"/>
+<text x="401" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#374151">Sur</text>
+<text x="453.8" y="108" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#6B7280">Norte resaltada · eje desde $0 · total mensual al pie</text>
+<line x1="95" y1="465" x2="950" y2="465" stroke="#374151" stroke-width="1.5"/>
+<text x="85" y="469" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">0</text>
+<line x1="95" y1="418.2857142857143" x2="950" y2="418.2857142857143" stroke="#E5E7EB" stroke-width="1"/>
+<text x="85" y="422.2857142857143" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">$50k</text>
+<line x1="95" y1="371.57142857142856" x2="950" y2="371.57142857142856" stroke="#E5E7EB" stroke-width="1"/>
+<text x="85" y="375.57142857142856" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">$100k</text>
+<line x1="95" y1="324.8571428571429" x2="950" y2="324.8571428571429" stroke="#E5E7EB" stroke-width="1"/>
+<text x="85" y="328.8571428571429" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">$150k</text>
+<line x1="95" y1="278.14285714285717" x2="950" y2="278.14285714285717" stroke="#E5E7EB" stroke-width="1"/>
+<text x="85" y="282.14285714285717" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">$200k</text>
+<line x1="95" y1="231.42857142857142" x2="950" y2="231.42857142857142" stroke="#E5E7EB" stroke-width="1"/>
+<text x="85" y="235.42857142857142" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">$250k</text>
+<line x1="95" y1="184.71428571428572" x2="950" y2="184.71428571428572" stroke="#E5E7EB" stroke-width="1"/>
+<text x="85" y="188.71428571428572" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">$300k</text>
+<line x1="95" y1="138" x2="950" y2="138" stroke="#E5E7EB" stroke-width="1"/>
+<text x="85" y="142" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">$350k</text>
+<rect x="117.5" y="285.15" width="54" height="179.85000000000002" rx="2" fill="#6B7280"/>
+<text x="144.5" y="279.15" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$192,500</text>
+<rect x="179.5" y="224.328" width="54" height="240.672" rx="2" fill="#DC2626"/>
+<text x="206.5" y="218.328" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">$257,600</text>
+<rect x="241.5" y="366.3394285714286" width="54" height="98.66057142857142" rx="2" fill="#CBD5E1"/>
+<text x="268.5" y="360.3394285714286" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$105,600</text>
+<rect x="303.5" y="323.1754285714286" width="54" height="141.8245714285714" rx="2" fill="#94A3B8"/>
+<text x="330.5" y="317.1754285714286" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$151,800</text>
+<text x="237.5" y="492" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Julio</text>
+<text x="237.5" y="512" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">Total depurado: $707,500</text>
+<rect x="402.5" y="225.35571428571427" width="54" height="239.64428571428573" rx="2" fill="#6B7280"/>
+<text x="429.5" y="219.35571428571427" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$256,500</text>
+<rect x="464.5" y="293.46514285714284" width="54" height="171.53485714285716" rx="2" fill="#DC2626"/>
+<text x="491.5" y="287.46514285714284" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">$183,600</text>
+<rect x="526.5" y="370.35685714285717" width="54" height="94.64314285714283" rx="2" fill="#CBD5E1"/>
+<text x="553.5" y="364.35685714285717" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$101,300</text>
+<rect x="588.5" y="329.9022857142857" width="54" height="135.0977142857143" rx="2" fill="#94A3B8"/>
+<text x="615.5" y="323.9022857142857" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$144,600</text>
+<text x="522.5" y="492" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Agosto</text>
+<text x="522.5" y="512" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">Total depurado: $686,000</text>
+<rect x="687.5" y="160.89" width="54" height="304.11" rx="2" fill="#6B7280"/>
+<text x="714.5" y="154.89" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$325,500</text>
+<rect x="749.5" y="421.55571428571426" width="54" height="43.44428571428574" rx="2" fill="#DC2626"/>
+<text x="776.5" y="415.55571428571426" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">$46,500</text>
+<rect x="811.5" y="374.094" width="54" height="90.906" rx="2" fill="#CBD5E1"/>
+<text x="838.5" y="368.094" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$97,300</text>
+<rect x="873.5" y="272.07000000000005" width="54" height="192.92999999999995" rx="2" fill="#94A3B8"/>
+<text x="900.5" y="266.07000000000005" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#374151">$206,500</text>
+<text x="807.5" y="492" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">Septiembre</text>
+<text x="807.5" y="512" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#6B7280">Total depurado: $675,800</text>
+<text x="776.5" y="398" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">−81.9 % vs. julio</text>
+<text x="60" y="548" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#6B7280">Datos depurados: 74 filas. Se excluyó V-3099 (junio, fuera del periodo), el duplicado V-3160 y V-3151 ($301,000, por confirmar); V-3127 (monto vacío) no suma.</text>
+<text x="60" y="568" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#6B7280">Fuente: tabla de ventas de Distribuidora Solmar, julio–septiembre 2026. Gráfica de barras agrupadas; solo Norte va en rojo.</text>
+</svg>
